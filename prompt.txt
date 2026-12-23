@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun One-Line Cheeseburger Recipe bounty: a tiny program writing one line of at most 160 characters with a classic McDonald's-style cheeseburger recipe — soft bun, thin beef patty, American cheese, pickles, diced onion, ketchup, mustard — with concrete amounts and cooking order.
